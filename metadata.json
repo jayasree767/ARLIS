@@ -1,0 +1,6 @@
+{
+  "name": "ARLIS - Adaptive Rural Location Intelligence System",
+  "description": "AI + GIS emergency location intelligence platform for rural areas solving the last-mile approach problem with landmark extraction, road accessibility, and responder approach routing.",
+  "requestFramePermissions": ["geolocation", "microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
